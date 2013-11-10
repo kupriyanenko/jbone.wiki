@@ -1,10 +1,10 @@
 [jBone](#jbone)
 
-* [jBone(selector)](#jboneselector)
-* [jBone(element)](#jboneelement)
-* [jBone(elementArray)](#jboneelementarray)
-* [jBone(jBoneObject)](#jbonejboneobject)
-* [jBone(html[, attributes])](#jbonehtml-attributes)
+* [jBone(selector)](jBone#jboneselector)
+* [jBone(element)](jBone#jboneelement)
+* [jBone(elementArray)](jBone#jboneelementarray)
+* [jBone(jBoneObject)](jBone#jbonejboneobject)
+* [jBone(html[, attributes])](jBone#jbonehtml-attributes)
 
 [Attributes](#attributes)
 
