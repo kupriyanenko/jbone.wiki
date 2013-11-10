@@ -24,10 +24,10 @@ Get the HTML contents of the first element in the set of matched elements.
 
 ### .html(html)
 
-```A string of HTML to set as the content of each matched element.```
+```html``` A string of HTML, HTMLElement, jBone Object or DocumentFragment to set as the content of each matched element.
 
-Set the HTML contents of each element in the set of matched elements. Can takes the argument like String, HTMLElement, jBone or DocumentFragment.
 
+Set the HTML contents of each element in the set of matched elements.
 ### .empty()
 
 This method does not accept any arguments.
