@@ -1,4 +1,4 @@
-[jBone](#jbone)
+[jBone](jBone)
 
 * [jBone(selector)](jBone#jboneselector)
 * [jBone(element)](jBone#jboneelement)
