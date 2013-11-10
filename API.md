@@ -8,10 +8,10 @@
 
 [Attributes](#attributes)
 
-* [.attr(attributeName)](#attrattributename)
-* [.attr(attributeName, value)](#attrattributename-value)
-* [.attr(attributes)](#attrattributes)
+* [.attr(attributeName)](Attributes#attrattributename)
+* [.attr(attributeName, value)](Attributes#attrattributename-value)
+* [.attr(attributes)](Attributes#attrattributes)
 * [.val()](#val)
-* [.val(value)](#valvalue)
-* [.css(propertyName, value)](#csspropertyname-value)
-* [.css(properties)](#cssproperties)
+* [.val(value)](Attributes#valvalue)
+* [.css(propertyName, value)](Attributes#csspropertyname-value)
+* [.css(properties)](Attributes#cssproperties)
