@@ -28,6 +28,6 @@ Remove an event handler.
 
 ### .trigger(event)
 
-```event``` One or more space-separated event types and optional namespaces, such as ```click``` or ```submit```.
+```event``` One or more space-separated event types and optional namespaces, such as ```click mouseover``` or ```submit```.
 
 Execute all handlers and behaviors attached to the matched elements for the given event type.
