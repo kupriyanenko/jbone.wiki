@@ -48,6 +48,8 @@ Get the parent of each element in the current set of matched elements.
 
 ### .parents(selector)
 
+```selector``` A string containing a selector expression to match elements against.
+
 Get the ancestors of each element in the current set of matched elements, optionally filtered by a selector.
 
 ### .empty()
