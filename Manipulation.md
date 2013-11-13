@@ -40,6 +40,16 @@ Insert content, specified by the parameter, to the end of each element in the se
 
 Insert every element in the set of matched elements to the end of the target.
 
+### .parent()
+
+This method does not accept any arguments.
+
+Get the parent of each element in the current set of matched elements.
+
+### .parents(selector)
+
+Get the ancestors of each element in the current set of matched elements, optionally filtered by a selector.
+
 ### .empty()
 
 This method does not accept any arguments.
