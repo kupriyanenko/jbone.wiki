@@ -1,6 +1,8 @@
-### jBone(selector)
+### jBone(selector[, context])
 
 ```selector``` A string containing a selector expression
+
+```context``` A DOM Element, Document, or jBone to use as context
 
 Accepts a string containing a CSS selector which is then used to match a set of elements.
 
