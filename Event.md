@@ -1,18 +1,22 @@
-### .on(event[, selector], handler)
+### .on(event[, selector, data], handler)
 
 ```event``` One or more space-separated event types and optional namespaces, such as ```click``` or ```keydown.myPlugin keyup```.
 
 ```selector``` A selector string to filter the descendants of the selected elements that trigger the event. If the selector is null or omitted, the event is always triggered when it reaches the selected element.
 
+```data``` Data to be passed to the handler in `event.data` when an event is triggered.
+
 ```handler``` A function to execute when the event is triggered. The value false is also allowed as a shorthand for a function that simply does return false.
 
 Attach an event handler function for one or more events to the selected elements.
 
-### .one(event[, selector], handler)
+### .one(event[, selector, data], handler)
 
 ```event``` One or more space-separated event types and optional namespaces, such as ```click``` or ```keydown.myPlugin```.
 
 ```selector``` A selector string to filter the descendants of the selected elements that trigger the event. If the selector is null or omitted, the event is always triggered when it reaches the selected element.
+
+```data``` Data to be passed to the handler in `event.data` when an event is triggered.
 
 ```handler``` A function to execute when the event is triggered.
 
