@@ -1,4 +1,4 @@
-### .on(event[, selector, data], handler)
+### .on (event[, selector, data], handler)
 
 ```event``` One or more space-separated event types and optional namespaces, such as ```click``` or ```keydown.myPlugin keyup```.
 
