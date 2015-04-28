@@ -8,6 +8,8 @@
   * [toggleClass](attributes#toggleclassclassname)
   * [hasClass](attributes#hasclassclassname)
 * [[Data]]
+  * [data](data#datakey-value)
+  * [removeData](data#removedatakey)
 * [[Event]]
   * [on](event#onevent-selector-data-handler)
   * [one](event##oneevent-selector-data-handler)
