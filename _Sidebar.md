@@ -1,4 +1,12 @@
 * [[Attributes]]
+  * [attr](attributes#attrattributename)
+  * [removeAttr](attributes#removeattrattributename)
+  * [val](attributes#val)
+  * [css](attributes#csspropertyname-value)
+  * [addClass](attributes#addclassclassname)
+  * [removeClass](attributes#removeclassclassname)
+  * [toggleClass](attributes#toggleclassclassname)
+  * [hasClass](attributes#hasclassclassname)
 * [[Data]]
 * [[Event]]
   * [on](event#onevent-selector-data-handler)
