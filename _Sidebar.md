@@ -8,6 +8,16 @@
 * [[Internals]]
 * [[jBone]]
 * [[Manipulation]]
+  * [html](manipulation#html)
+  * [append](manipulation#appendcontent)
+  * [appendTo](manipulation#appendtoelement)
+  * [empty](manipulation#empty)
+  * [remove](manipulation#remove)
 * [[Traversing]]
+  * [find](traversing#findselector)
+  * [get](traversing#getindex)
+  * [eq](traversing#eqindex)
+  * [toArray](traversing#toarray)
+  * [add](traversing#addselector)
 * [[Utilities]]
 
