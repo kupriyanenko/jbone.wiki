@@ -20,4 +20,7 @@
   * [toArray](traversing#toarray)
   * [add](traversing#addselector)
 * [[Utilities]]
-
+  * [merge](utilities#jbonemergefirst-second)
+  * [extend](utilities#jboneextendtarget-object1-objectn)
+  * [makeArray](utilities#jbonemakearrayobj)
+  * [unique](utilities#jboneuniquearray)
