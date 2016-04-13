@@ -22,7 +22,7 @@ Attach an event handler function for one or more events to the selected elements
 
 Attach a handler to an event for the elements. The handler is executed at most once per element per event type.
 
-### .off( events [, selector ] [, handler ] )
+### .off(event[, selector, handler])
 
 ```event``` One or more space-separated event types and optional namespaces, or just namespaces, such as ```click```, ```keydown.myPlugin```, or ```.myPlugin```.
 
