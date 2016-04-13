@@ -13,7 +13,7 @@
 * [[Event]]
   * [on](event#onevent-selector-data-handler)
   * [one](event##oneevent-selector-data-handler)
-  * [off](event#off-events--selector---handler--)
+  * [off](event#offevent-selector-handler)
   * [trigger](event#triggerevent)
 * [[Internals]]
 * [[jBone]]
