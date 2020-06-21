@@ -8,7 +8,9 @@ Get the descendants of each element in the current set of matched elements, filt
 
 ```index``` A zero-based integer indicating which element to retrieve.
 
-Retrieve the DOM elements matched by the jQuery object.
+### .get()
+
+Retrieve the DOM element at the specified index, or all elements if no index is provided.
 
 ### .eq(index)
 
@@ -26,7 +28,7 @@ Get the parent of each element in the current set of matched elements.
 
 This method does not accept any arguments.
 
-Retrieve all the elements contained in the jQuery set, as an array.
+Retrieve all the DOM elements contained in the set of matched elements as an array.
 
 ### .add(selector)
 
@@ -42,7 +44,7 @@ Retrieve all the elements contained in the jQuery set, as an array.
 
 ### .add(selection)
 
-```selection``` An existing jQuery object to add to the set of matched elements.
+```selection``` An existing jBone object to add to the set of matched elements.
 
 ### .add(selector, context)
 
@@ -50,4 +52,4 @@ Retrieve all the elements contained in the jQuery set, as an array.
 
 ```context``` The point in the document at which the selector should begin matching; similar to the context argument of the $(selector, context) method.
 
-Create a new jQuery object with elements added to the set of matched elements.
+Create a new jBone object with elements added to the set of matched elements.
